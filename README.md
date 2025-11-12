@@ -1,7 +1,7 @@
 # SeFA-Policy: Fast and Accurate Visuomotor Policy Learning with Selective Flow Alignment
 
 [[Project page]](https://rongxuezoe.github.io/SeFAPolicy-homepage/)
-[[Paper]](https://?/#paper)
+[[Paper]](http://arxiv.org/abs/2511.08583)
 
 [Rong Xue](http://rongxuezoe.github.io/)<sup>1*</sup>,
 [Jiageng Mao](https://pointscoder.github.io/)<sup>1*</sup>,
